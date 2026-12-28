@@ -52,9 +52,12 @@
   (чистая / тихая / фоновый шум).
 - Объём: N записей.
 
-![Транскрибация](audio-transcription/label-studio-audio.png)
+![Транскрибация](audio-transcription/label-studio-audio_1.png)
+![Транскрибация](audio-transcription/label-studio-audio_2.png)
 
 ## 5. Разметка и модерация (Яндекс Задания)
 
 173 выполненных задания: классификация и детекция объектов на фото,
 транскрибация аудио, модерация текстов.
+
+![Яндекс Задания](yandex-tasks/screenshot.png).
