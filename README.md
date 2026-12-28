@@ -28,6 +28,8 @@
 - Покадровая самопроверка, исправление пограничных случаев.
 
 ![Трекинг в CVAT](video-tracking/frame-with-tracks.png)
+![Трекинг в CVAT](video-tracking/track-details.png)
+![Трекинг в CVAT](video-tracking/tracking-demo.mp4)
 
 Разметка (экспорт): [video-tracking/annotations.xml](video-tracking/annotations.xml)
 
