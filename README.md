@@ -29,7 +29,7 @@
 
 ![Трекинг в CVAT](video-tracking/frame-with-tracks.png)
 ![Трекинг в CVAT](video-tracking/track-details.png)
-![Демонстрация трекинга](video-tracking/tracking-demo (1).mp4)
+![Демонстрация трекинга](video-tracking/tracking-demo.mp4)
 
 Разметка (экспорт): [video-tracking/annotations.xml](video-tracking/annotations.xml)
 
