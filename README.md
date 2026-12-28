@@ -36,9 +36,10 @@
 ## 3. Детекция объектов на 2D-изображениях (Label Studio)
 
 - Задача: bounding boxes, классы car / bike / human, уличные сцены.
-- Объём: N изображений (подставьте число с вкладки Tasks).
+- Объём: 7 изображений.
 
-![2D-детекция](2d-detection/label-studio-example.png)
+![2D-детекция](2d-detection/label-studio-example_1.png)
+![2D-детекция](2d-detection/label-studio-example_2.png)
 
 Разметка (экспорт): [2d-detection/annotations.json](2d-detection/annotations.json)
 
