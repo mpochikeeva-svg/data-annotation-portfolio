@@ -30,7 +30,8 @@
 ![Трекинг в CVAT](video-tracking/frame-with-tracks.png)
 ![Трекинг в CVAT](video-tracking/track-details.png)
 ![Демонстрация трекинга](video-tracking/tracking-demo.mp4)
-![Watch the video](https://raw.githubusercontent.com/mpochikeeva-svg/data-annotation-portfolio/main/video-tracking/tracking-demo.mp4)(https://raw.githubusercontent.com/mpochikeeva-svg/data-annotation-portfolio/main/video-tracking/tracking-demo.mp4)
+![Watch the video](https://github.com/mpochikeeva-svg/data-annotation-portfolio/raw/refs/heads/main/video-tracking/tracking-demo.mp4)(https://github.com/mpochikeeva-svg/data-annotation-portfolio/raw/refs/heads/main/video-tracking/tracking-demo.mp4)
+
 
 
 Разметка (экспорт): [video-tracking/annotations.xml](video-tracking/annotations.xml)
