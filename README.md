@@ -13,7 +13,9 @@
 
 
 ![3D-разметка KITTI в CVAT](kitti-3D/cvat-top-view_0.png)
+![3D-разметка KITTI в CVAT](kitti-3D/cvat-projections_0.png)
 ![3D-разметка KITTI в CVAT](kitti-3D/cvat-top-view_11.png)
+![3D-разметка KITTI в CVAT](kitti-3D/cvat-projections_11.png)
 
 Разметка (экспорт): [kitti-3D/annotations.xml](kitti-3D/annotations.xml)
 
