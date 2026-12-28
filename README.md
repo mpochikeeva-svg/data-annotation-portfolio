@@ -11,7 +11,9 @@
 - Выравнивание боксов по проекциям Top/Side/Front
   с привязкой к синхронизированному кадру камеры.
 
-![3D-разметка KITTI в CVAT](kitti-3d/cvat-top-view.png)
+
+![3D-разметка KITTI в CVAT](kitti-3d/cvat-top-view_0.png)
+![3D-разметка KITTI в CVAT](kitti-3d/cvat-top-view_11.png)
 
 Разметка (экспорт): [kitti-3d/annotations.xml](kitti-3d/annotations.xml)
 
