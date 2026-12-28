@@ -15,7 +15,7 @@
 ![3D-разметка KITTI в CVAT](kitti-3D/cvat-top-view_0.png)
 ![3D-разметка KITTI в CVAT](kitti-3D/cvat-top-view_11.png)
 
-Разметка (экспорт): [kitti-3d/annotations.xml](kitti-3d/annotations.xml)
+Разметка (экспорт): [kitti-3D/annotations.xml](kitti-3D/annotations.xml)
 
 ## 2. Трекинг объектов на видео (CVAT)
 
